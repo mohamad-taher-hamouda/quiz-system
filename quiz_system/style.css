@@ -1,0 +1,152 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #f1f5f9;
+}
+
+/* ---------- صفحات الدخول والتسجيل ---------- */
+.auth-body {
+    text-align: center;
+}
+
+.container {
+    background-color: white;
+    width: 350px;
+    max-width: 92%;
+    margin: 80px auto;
+    padding: 30px;
+    border-radius: 15px;
+}
+
+.container h1 {
+    color: #2563eb;
+}
+
+.container input {
+    width: 90%;
+    padding: 12px;
+    margin: 10px 0;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
+
+/* ---------- الأزرار ---------- */
+button,
+.btn {
+    display: inline-block;
+    background-color: #2563eb;
+    color: white;
+    text-decoration: none;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 14px;
+}
+
+button:hover,
+.btn:hover {
+    background-color: #1d4ed8;
+}
+
+/* ---------- الرسائل ---------- */
+.msg-error   { color: red; }
+.msg-success { color: green; }
+
+/* ---------- لوحة التحكم ---------- */
+.sidebar {
+    width: 230px;
+    height: 100vh;
+    background-color: #1e293b;
+    position: fixed;
+    top: 0;
+    left: 0;
+    padding: 25px;
+}
+
+.sidebar h2 {
+    color: white;
+    margin-bottom: 40px;
+}
+
+.sidebar a {
+    display: block;
+    color: white;
+    text-decoration: none;
+    padding: 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+}
+
+.sidebar a:hover {
+    background-color: #2563eb;
+}
+
+.main-content {
+    margin-left: 230px;
+    padding: 30px;
+}
+
+.card {
+    background: white;
+    padding: 25px;
+    border-radius: 12px;
+    margin-top: 20px;
+}
+
+/* ---------- الموبايل ---------- */
+@media (max-width: 700px) {
+    .sidebar {
+        position: static;
+        width: 100%;
+        height: auto;
+    }
+    .main-content {
+        margin-left: 0;
+    }
+}
+
+/* ---------- الجداول ---------- */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    background: white;
+    border-radius: 12px;
+    overflow: hidden;
+    margin-top: 20px;
+}
+
+th, td {
+    padding: 12px 15px;
+    text-align: left;
+    border-bottom: 1px solid #e2e8f0;
+}
+
+th {
+    background-color: #e2e8f0;
+}
+
+/* ---------- حل الامتحان ---------- */
+.choice {
+    display: block;
+    padding: 10px 12px;
+    margin-top: 8px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+.choice:hover {
+    background-color: #f1f5f9;
+}
+
+.card input[type="number"] {
+    width: 120px;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 8px;
+}
